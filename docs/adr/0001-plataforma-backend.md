@@ -1,7 +1,7 @@
 # ADR-0001: Plataforma do backend
 
 - **Status:** Aceita
-- **Data:** 2026-12-02
+- **Data:** 2026-12-02 · **Issue:** #3
 
 ## Contexto
 
